@@ -1,41 +1,36 @@
 <div align="center">
-  <img src="https://media0.giphy.com/media/2zeji2UedvZzvIZ45N/giphy.gif" width="200"/>
+  <img src="https://media0.giphy.com/media/2zeji2UedvZzvIZ45N/giphy.gif" width="200" alt="Profile animation" />
 </div>
 
-### :raising_hand_man: About Me:
+### :raising_hand_man: About Me
 
-Hello, I am Alan, a front-end engineer specializing in JavaScript-based programming languages. I have expertise in project development using the React framework in conjunction with Redux and TypeScript. For backend work, I use Express.js.
+Hi, I'm Alan, a front-end engineer in Taipei. I work mainly with React, TypeScript and Vue.
 
-### :hammer_and_wrench: Language and Tools:
+I'm currently learning back-end and cloud development, and working toward becoming a full-stack engineer.
 
-<div align="center">
-  <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=FFFFFF" alt="HTML5" />
-  <img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=FFFFFF" alt="CSS3" />
-  <img src="https://img.shields.io/badge/SASS-C56294?style=for-the-badge&logo=sass&logoColor=FFFFFF" alt="Sass" />
-  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=000000" alt="JavaScript" />
-  <img src="https://img.shields.io/badge/React-61DAFB?style=for-the-badge&logo=react&logoColor=000000" alt="React" />
-  <img src="https://img.shields.io/badge/Redux-764ABC?style=for-the-badge&logo=redux&logoColor=FFFFFF" alt="Redux" />  
-</div>
+### :hammer_and_wrench: Languages and Tools
 
-<div align="center">
-  <img src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white" alt="TypeScript" />
-  <img src="https://img.shields.io/badge/Socket.io-black?style=for-the-badge&logo=socket.io&badgeColor=010101" alt="Socket.io" />
-  <img src="https://img.shields.io/badge/node.js-6DA55F?style=for-the-badge&logo=node.js&logoColor=white" alt="Node.js" />
-  <img src="https://img.shields.io/badge/express.js-%23404d59.svg?style=for-the-badge&logo=express&logoColor=%2361DAFB" alt="Express.js" />
-  <img src="https://img.shields.io/badge/PostgreSQL-31648D?style=for-the-badge&logo=postgresql&logoColor=FFFFFF" alt="PostgreSQL" />
-</div>
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
+![React](https://img.shields.io/badge/React-61DAFB?style=for-the-badge&logo=react&logoColor=black)
+![Vue.js](https://img.shields.io/badge/Vue.js-4FC08D?style=for-the-badge&logo=vuedotjs&logoColor=white)
+![TanStack Query](https://img.shields.io/badge/TanStack_Query-FF4154?style=for-the-badge&logo=reactquery&logoColor=white)
+![Redux](https://img.shields.io/badge/Redux-764ABC?style=for-the-badge&logo=redux&logoColor=white)
+![Sass](https://img.shields.io/badge/Sass-CC6699?style=for-the-badge&logo=sass&logoColor=white)
+![Vite](https://img.shields.io/badge/Vite-646CFF?style=for-the-badge&logo=vite&logoColor=white)
+![Nx](https://img.shields.io/badge/Nx-143055?style=for-the-badge&logo=nx&logoColor=white)
+![Node.js](https://img.shields.io/badge/Node.js-5FA04E?style=for-the-badge&logo=nodedotjs&logoColor=white)
+![Express](https://img.shields.io/badge/Express-000000?style=for-the-badge&logo=express&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)
 
-### :chart_with_upwards_trend: Github Stats:
+### :file_folder: Side Projects
 
-<div align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Alanwei0502&layout=donut&hide=md" />
-</div>
+- [Point Pro](https://github.com/Alanwei0502/Point-Pro): a restaurant reservation and ordering system. I'm rewriting it in Go and Next.js to learn full-stack development. It runs locally and isn't deployed yet.
+- [PotatoKit](https://alanwei0502.github.io/potatokit/): small everyday tools that run in the browser, such as bill splitting and image compression.
 
-### :brain: Currently Learning:
+### :brain: Currently Learning
 
-- NodeJS
-- Express
-- TypeScript
-- Frontend Performance Optimization
-- Design Pattern
+- Go
 - Next.js
+- Flutter
+- AWS and Terraform
