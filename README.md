@@ -25,7 +25,7 @@ I'm currently learning back-end and cloud development, and working toward becomi
 
 ### :file_folder: Side Projects
 
-- [Point Pro](https://github.com/Alanwei0502/Point-Pro): a restaurant reservation and ordering system. I'm rewriting it in Go and Next.js to learn full-stack development. It runs locally and isn't deployed yet.
+- [Point Pro](https://alanwei0502.github.io/Point-Pro/): a restaurant reservation and ordering system. I'm rewriting it in Go and Next.js to learn full-stack development. It runs locally and isn't deployed yet.
 - [PotatoKit](https://alanwei0502.github.io/potatokit/): small everyday tools that run in the browser, such as bill splitting and image compression.
 
 ### :brain: Currently Learning
